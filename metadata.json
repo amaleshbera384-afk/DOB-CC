@@ -1,0 +1,5 @@
+{
+  "name": "ChronoWise - Age & Insight Calculator",
+  "description": "A modern age calculator that not only calculates your precise age but uses Gemini AI to provide historical context, zodiac insights, and fun facts about your specific birth date.",
+  "requestFramePermissions": []
+}
